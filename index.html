@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <title>My First Website</title>
+
   <style>
     body {
       font-family: Arial, sans-serif;
@@ -10,6 +11,7 @@
       background-color: #f0f4f8;
       padding-top: 80px;
     }
+
     button {
       padding: 12px 24px;
       font-size: 18px;
@@ -19,18 +21,31 @@
       border-radius: 8px;
       cursor: pointer;
     }
+
+    #message {
+      font-size: 40px;
+      font-weight: bold;
+      color: #2b8a3e;
+    }
   </style>
 </head>
+
 <body>
+
   <h1>Welcome to my website</h1>
-  <p>This is my project on GitHub.</p>
+  <p>This is my first project on GitHub.</p>
+
   <button onclick="sayHello()">Click me</button>
+
   <p id="message"></p>
 
   <script>
     function sayHello() {
-      document.getElementById("message").innerText = "Hello! It works!";
+      let randomNumber = Math.floor(Math.random() * 199) + 1;
+
+      document.getElementById("message").textContent = randomNumber;
     }
   </script>
+
 </body>
 </html>
