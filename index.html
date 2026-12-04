@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My First Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #f0f4f8;
+      padding-top: 80px;
+    }
+    button {
+      padding: 12px 24px;
+      font-size: 18px;
+      background-color: #2b8a3e;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to my website</h1>
+  <p>This is my project on GitHub.</p>
+  <button onclick="sayHello()">Click me</button>
+  <p id="message"></p>
+
+  <script>
+    function sayHello() {
+      document.getElementById("message").innerText = "Hello! It works!";
+    }
+  </script>
+</body>
+</html>
